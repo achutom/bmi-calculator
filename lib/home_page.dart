@@ -86,7 +86,7 @@ class _HomePageState extends State<HomePage> {
                       print('pressed');
                     },
                     colour: defaultLayoutColor,
-                    cardChild: Text('add'),
+                    cardChild: const Text('add'),
                   ),
                 ),
                 Expanded(
@@ -95,7 +95,7 @@ class _HomePageState extends State<HomePage> {
                     print('pressed');
                   },
                   colour: defaultLayoutColor,
-                  cardChild: Text('add'),
+                  cardChild: const Text('add'),
                 )),
               ],
             ),
