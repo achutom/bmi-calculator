@@ -1,6 +1,6 @@
-# bmi_calculator
+# Bmi Calculator
 
-Bmi calculator.
+Simple Bmi calculator.
 
 ## Getting Started
 
